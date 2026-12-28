@@ -1,7 +1,7 @@
 document.addEventListener("DOMContentLoaded", function () {
 
     // =========================
-    // 🧠 CALCULAR FECHA
+    // CALCULAR FECHA
     // =========================
     const ahora = new Date();
     const hora = ahora.getHours();
@@ -20,7 +20,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
     // =========================
-    // 📲 BOTONES WHATSAPP (TODO EN UNO)
+    // BOTONES WHATSAPP (TODO EN UNO)
     // =========================
     document.querySelectorAll(".btn-primary-wa").forEach(boton => {
         boton.addEventListener("click", function(e) {
@@ -41,7 +41,7 @@ Fecha sugerida: ${fechaFormateada}`;
 
 
     // =========================
-    // ✂️ SERVICIOS (opcional)
+    // SERVICIOS (opcional)
     // =========================
     document.querySelectorAll(".service-btn").forEach(btn => {
         btn.addEventListener("click", function () {
@@ -60,7 +60,7 @@ Fecha sugerida: ${fechaFormateada}`;
 
 
     // =========================
-    // 📲 FORMULARIO (opcional)
+    // FORMULARIO (opcional)
     // =========================
     const form = document.getElementById("form-agenda");
 
